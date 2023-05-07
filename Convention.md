@@ -3,7 +3,7 @@
 {type}/{fe/be}/{feature name}
 
 ex) feat/fe/input
-    fix/be/form_api
+    fix/be/form-api
 ```
 - main,dev 직접 푸쉬 금지
 - dev 브랜치에서 동작 확인후 main으로 merge

@@ -1,4 +1,10 @@
 # Branch Convention
+```
+{type}/{fe/be}/{feature name}
+
+ex) feat/fe/input
+    fix/be/form_api
+```
 - main,dev 직접 푸쉬 금지
 - dev 브랜치에서 동작 확인후 main으로 merge
 - 급히 수정해야하는 이슈의 경우 dev 브랜치로 바로 push

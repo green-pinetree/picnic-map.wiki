@@ -385,6 +385,28 @@ GET /api/place/detail?type=7&id=101
 ```
 
 **참고사항**: data.detail.\*의 경우 값이 없으면 `null`
+  -  id: 레코드 아이디,
+  -  type{}: 시설 타입 정보 
+     - code: 0~7
+     - msg: code에 대한 이름 값
+  -  name: 시설 이름
+  -  content: 기본 설명
+  -  lng: 경도
+  -  lat: 위도
+  -  image[]: 이미지 url
+  - detail{}: 원본 데이터에 따라서 값이 없는 경우 null
+     - area: 공원 면적
+     - mainEquip: 공원 시설
+     - mainPlants: 공원 식물
+     - directions: 문화/둘레길 길안내
+     - address: 공원/문화 주소
+     - tel: 공원/문화 전화번호
+     - distance: 둘레길 길이
+     - leadTime: 둘레길 소요시간
+     - relateSubway: 둘레길 연계 지하철역
+     - path: 둘레길 코스 지점 좌표
+     - homepage: 공원/문화 홈페이지 주소
+
 
 #### 실패 응답
 

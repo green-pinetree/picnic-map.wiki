@@ -77,7 +77,6 @@ GET /api/geolocation
 | type     | number[] | 조회 장소 유형 (all)               |
 | lng      | number | 사용자 지도 중심 (126.97738)        |
 | lat      | number | 사용자 지도 중심 (37.575843)        |
-| lngRB    | number | 사용자 지도 우하단 경도 (126.97738) |
 | page     | number | 출력 결과 페이지 (1)                |
 | size     | number | 공원,둘레길,문화시설 별 조회 개수 (10)|
 

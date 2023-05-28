@@ -3,6 +3,10 @@
 > 나들이 갈까? 나들이 장소 추천 서비스  
 > 도심에서 자연을 만나는 경험
 
+## 설계
+<img src="https://github.com/green-pinetree/picnic-map/assets/81913106/79f81bd1-f054-4949-b05d-e1f9a46e305c" width="336" height="490"/>
+
+
 ## 기술 스택
 
 | Category | Tech Stack                                                                                                                                                                                                                                                                                                                     |

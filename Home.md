@@ -1,5 +1,8 @@
 <img src="https://github.com/green-pinetree/picnic-map/assets/81913106/56c37956-bbec-48e2-962b-ccb3157ef0dc" width="300" height="120"/>
 
+> 나들이 갈까? 나들이 장소 추천 서비스  
+> 도심에서 자연을 만나는 경험
+
 ## 기술 스택
 
 | Category | Tech Stack                                                                                                                                                                                                                                                                                                                     |
@@ -13,3 +16,14 @@
 - Team Convention 보러가기: [Convention](https://github.com/green-pinetree/picnic-map/wiki/Convention)
 - 디자인 보러가기: [Design](https://www.figma.com/file/GPcrDETAEKtHCqjYEn0kPz/%EB%82%98%EB%93%A4%EC%9D%B4-%EA%B0%88%EA%B9%8C%3F?type=design&node-id=0-1&t=20E5Euc6zKn15PNe-0)
 - API 스펙 보러가기: [API](https://github.com/green-pinetree/picnic-map/wiki/API)
+
+## 팀원
+
+<table>
+  <th><a href="https://github.com/leesunmin1231">이선민</a></th>
+  <th><a href="https://github.com/yongseok-dev">최용석</a></th>
+  <tr>
+    <td><img src="https://avatars.githubusercontent.com/u/81913106?v=4" width="180" height="180"/></td>
+    <td><img src="https://avatars.githubusercontent.com/u/106823684?v=4" width="180" height="180"/></td>
+  </tr>
+</table>

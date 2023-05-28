@@ -30,4 +30,8 @@
     <td><img src="https://avatars.githubusercontent.com/u/81913106?v=4" width="180" height="180"/></td>
     <td><img src="https://avatars.githubusercontent.com/u/106823684?v=4" width="180" height="180"/></td>
   </tr>
+  <tr>
+    <td align="center">프론트엔드 개발</td>
+    <td align="center">백엔드 개발</td>
+  </tr>
 </table>

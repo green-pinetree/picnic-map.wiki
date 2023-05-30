@@ -10,3 +10,6 @@
 
 ## 트러블 슈팅 문서
 - [프론트엔드 배포 트러블 슈팅](https://github.com/green-pinetree/picnic-map/wiki/%EB%B0%B0%ED%8F%AC-%ED%8A%B8%EB%9F%AC%EB%B8%94-%EC%8A%88%ED%8C%85)
+
+## 회고
+- [1차 회고](https://github.com/green-pinetree/picnic-map/wiki/%ED%9A%8C%EA%B3%A0)

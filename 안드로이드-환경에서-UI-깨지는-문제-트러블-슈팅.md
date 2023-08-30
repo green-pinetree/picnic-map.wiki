@@ -62,24 +62,21 @@ export default function Home() {
 
   return (
     <Wrapper>
-      {width > BREAK_POINT.mobile && <SideBar {...{ isLoading, isGetLocation }} />}
-      {width <= BREAK_POINT.mobile && <Header mobile />}
+      <SideBar isLoading={isLoading || isGetLocation} />
+      <TobBar />
       <Section>
-        {width <= BREAK_POINT.mobile && <SearchContainer />}
-        {!search && !id && <Filter />}
-        {isGetLocation ? (
-          <LoadingContainer>
-            <Loading />
-          </LoadingContainer>
-        ) : (
-          <Map />
-        )}
+         {!search && !id && <Filter />}
+         {isGetLocation ? (
+           <LoadingContainer>
+             <Loading />
+           </LoadingContainer>
+         ) : (
+           <Map />
+         )}
       </Section>
-      {width <= BREAK_POINT.mobile && (
-        <Drawer isDetail={!!id}>
-          {id ? <Detail /> : <PlaceList isLoading={isLoading || isGetLocation} mobile />}
-        </Drawer>
-      )}
+      <Drawer isDetail={!!id}>
+         {id ? <Detail /> : <PlaceList isLoading={isLoading || isGetLocation} mobile />}
+      </Drawer>
     </Wrapper>
   );
 }

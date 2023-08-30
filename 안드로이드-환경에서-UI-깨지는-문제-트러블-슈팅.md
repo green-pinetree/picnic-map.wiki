@@ -54,7 +54,7 @@ Performence 탭을 통해 memory를 체크해봤다.
 
 <br />
 
-```
+```tsx
 export default function Home() {
   const { id, search } = useQueryString();
   const { isGetLocation } = useUserLocation();
@@ -109,7 +109,7 @@ export default function Home() {
 
 <br />
 
-```
+```tsx
 export const usePlaceList = () => {
   const fetchPlaceList = useCallback(async () => {
     const data = await httpGet(주변 장소 목록 api);
@@ -143,7 +143,7 @@ export const usePlaceList = () => {
 
 <br />
 
-```
+```tsx
 const searchHandler = () => {
     router.push({
       pathname: '/',
@@ -162,7 +162,7 @@ const searchHandler = () => {
 
 <br />
 
-```
+```tsx
   useEffect(() => {
     if (!map) return;
     if (!center.latitude || !center.longitude) return;
